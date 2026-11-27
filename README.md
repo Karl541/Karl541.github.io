@@ -10,5 +10,12 @@ Responzivnost za karticu s novostima,
 Hijerarhijsko i estetsko poboljšanje stranice (povećavanje sitnog logotipa, dodavanje fontova i slično)
 Pojednostavljivanje (maknuti ogromne količine teksta)
 
-# Koristio sam
-HTML5, CSS i Javascript
+Prvi problem je taj što nedostaje glavni h1, Umetnuti prije prvog glavnog naslova "Info kutak", unutar glavnog sadržaja stranice.
+Drugi problem je engleski naziv polja u tražilici
+Treći Problem je u tome što društvene mreže nemaju nazive
+Četvrti problem je preskakanje veličina naslova (nema "regular" svojstvo koliko vidim)
+Peti problem je u css-u, treba nam focus-visible i prefers-reduced-motion kako se animacije nebi kretale u pozadini, osim ako hoveramo nad njima 
+
+Koristio sam
+HTML5, CSS i gledao sam izvorni kod stranice
+za sada nisam koristio Javascript
