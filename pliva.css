@@ -1,0 +1,16 @@
+
+:focus-visible {
+    outline: 3px solid #00965e !important;
+    outline-offset: 4px;
+    border-radius: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}
