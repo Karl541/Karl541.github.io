@@ -15,29 +15,90 @@
    </div>
 
 
-   <div class="header2">
-              <div class="header-container"></div>
-            <div class="logo-area"></div>
-      <div class="branding_logo">
-         <img alt="Logo Plive" loading="lazy" src="pliva-teva-logo.svg" height="80px" width="160px">| HRVATSKA</div>
-   </div>
-            <nav class="main-nav">
-                <a href="#">O PLIVI</a>
-                <a href="#">Info kutak</a>
-                <a href="#">Terapijska područja</a>
-                <a href="#">Proizvodi</a>
-                <a href="#">Zajednica</a>
-                <a href="#">Zajedno prema zdravlju</a>
-                <a href="#">Vaša karijera</a>
-            </nav>
-         </div>
+<header class="header2">
+
+    <div class="header-container">
+
+        <div class="logo-container">
+            <img src="pliva-teva-logo.svg" alt="Pliva" height="75" width="180">
+            <span class="divider">|</span>
+            <span class="country">HRVATSKA</span>
         </div>
+
+        <nav class="main-nav">
+            <a href="#">O PLIVI</a>
+            <a href="#">Info kutak</a>
+            <a href="#">Terapijska područja</a>
+            <a href="#">Proizvodi</a>
+            <a href="#">Zajednica</a>
+            <a href="#">Zajedno prema zdravlju</a>
+            <a href="#">Vaša karijera</a>
+        </nav>
+
     </div>
 
 </header>
 
 
    <style>
+
+      .header2 {
+    width: 100%;
+    background-color: #ffffff;
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 20px 50px;
+
+    box-sizing: border-box;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.logo-container img {
+    display: block;
+    height: auto;
+    max-height: 40px;
+}
+
+.divider {
+    font-size: 30px;
+    color: #0c5555;
+}
+
+.country {
+    font-size: 20px;
+    font-weight: bold;
+    color: #0c5555;
+    white-space: nowrap;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 18px;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: #333333;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
       .main-nav {
          font-family: sans-serif;
          color: #0e5757;
@@ -99,6 +160,8 @@
          font-weight: 800;
          color: #0e5757;
       }
+
+   /* Promjene u headerima, logotipu i u navu obuhvaćaju poboljšanja koja sam prvobitno mislio primijeniti na Logo zbog naizgled malene veličine na originalnoj stranici. Ovo je kraj JEDNOG od glavnih problema koje sam mogao naći.*/
    </style>
 
 
